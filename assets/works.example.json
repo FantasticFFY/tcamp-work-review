@@ -1,0 +1,42 @@
+{
+ "camp": {
+  "id": 11346,
+  "name": "",
+  "slug": "",
+  "admin_url": "https://tcampos.qq.com/v2/camps/camp/11346"
+ },
+ "task": {
+  "id": 5302,
+  "name": "AI 商業研究助理作業上傳",
+  "done": 24,
+  "total": 180,
+  "admin_url": "https://tcampos.qq.com/v2/camps/camp/11346/task/5302"
+ },
+ "count": 3,
+ "works": [
+  {
+   "wid": 9628,
+   "title": "E-bike產業深度調研報告",
+   "desc": "E-bike產業深度調研報告,对目标市场做出快速的评估，运用了市场调研skills",
+   "author": "徐靖",
+   "work_url": "https://tcamp.qq.com/creations/works/cIP9KRPBfQxVjCWI",
+   "is_selected": false,
+   "urls": {
+    "pics": [],
+    "files": [
+     "https://tencent-tech-camp-1306124692.cos.ap-guangzhou.myqcloud.com/public/works/pro/yoomgsqD/5302/56593064/material/E-bike%E7%94%A2%E6%A5%AD%E6%B7%B1%E5%BA%A6%E8%AA%BF%E7%A0%94%E5%A0%B1%E5%91%8A_1780023362046.pdf"
+    ],
+    "videos": [],
+    "apps": [],
+    "audios": [],
+    "threed": []
+   },
+   "npic": 0,
+   "nfile": 1,
+   "nvdo": 0,
+   "napp": 0,
+   "naud": 0,
+   "kind_hint": "doc"
+  }
+ ]
+}
